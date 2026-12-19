@@ -1,11 +1,11 @@
 
 # DNA Content Analyzer
 
-A beginner-friendly Python command-line tool for analysing DNA sequences stored in FASTA format.
+A Python command-line tool for analysing DNA sequences stored in FASTA format.
 
 ## Project Overview
 
-This project reads DNA sequences from a FASTA file and calculates basic sequence statistics. It was developed to practise Python programming and apply computational methods to biological data.
+This project reads DNA sequences from a FASTA file and calculates basic sequence statistics  , in which Python programming is used and computational methods are applied to biological data.
 
 ## Features
 
